@@ -3,4 +3,4 @@
 User-agent: *
 Disallow: /
 
-Sitemap: https://gamal215.github.io/talaa-9f3k/sitemap.xml
+Sitemap: https://gamal215.github.io/lujayn/sitemap.xml
