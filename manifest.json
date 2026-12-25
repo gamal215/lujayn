@@ -15,17 +15,31 @@
       "images": [
         {
           "file": "assets/img/t-01-a.jpg",
-          "sha256": "d08be0069d89b5a25c6f2429245b4d9e975a2c51d895fd01d2f2b15fb9d0ccb6",
-          "bytes": 29258,
+          "sha256": "bfd320bb61c8e3812d7e540ca04681139c3cdce6a8167e3f5b529ac201c6b945",
+          "bytes": 28507,
           "captured": "2026-11-18",
-          "slot": "portrait"
+          "slot": "face"
         },
         {
           "file": "assets/img/t-01-b.jpg",
-          "sha256": "c81b08596d4c328f246a4abf245dc2ec20952d076443052f65c8e9d013ec769e",
-          "bytes": 27371,
+          "sha256": "869e52670a5162b7694fbc8fede3c2254a12ecebb7eb508a1b8656f843f236ad",
+          "bytes": 25720,
           "captured": "2026-11-18",
-          "slot": "editorial"
+          "slot": "half"
+        },
+        {
+          "file": "assets/img/t-01-c.jpg",
+          "sha256": "4a00d1ec4dbef5747bfb69947fde1d8a80ef0093a24708b46444cd7a03c79ab3",
+          "bytes": 26762,
+          "captured": "2026-11-18",
+          "slot": "full"
+        },
+        {
+          "file": "assets/img/t-01-d.jpg",
+          "sha256": "62d1019349639117238a167e93b93dfdcafdf9bbb43fd468baf50187ce55aa75",
+          "bytes": 31023,
+          "captured": "2026-11-18",
+          "slot": "profile"
         }
       ],
       "measurements": {
@@ -44,14 +58,28 @@
           "version": 1,
           "slot": "portrait",
           "date": "2026-09-06",
-          "sha256": "4ab26a6d98e97e05d8c555b7736d28ddda4cf2f90c9803ef19590dc0548b5985",
+          "sha256": "547b61e17be535c3ceb9c81ba2f0bd99b9dd3a12e3c612eb02f73bc006e24f3c",
           "note": "Superseded by version 2"
         },
         {
           "version": 1,
           "slot": "editorial",
           "date": "2026-09-06",
-          "sha256": "343df2dba1a8e6cc71b5058771ffa837c739e604e2ef11f1af29591375797ae2",
+          "sha256": "a133830ecee745af26f09c57ecb85899b7a4411beb9e8472c90d5f47c9671fa5",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-09-06",
+          "sha256": "e27c5a7bce537b4f8766f58f115599ef13d042b03593a3df2c774b5350f40d8b",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-09-06",
+          "sha256": "0b94b33876dd89cd823fadc71332b3150ff4acbb185e3487dd4c8f0778923b13",
           "note": "Superseded by version 2"
         }
       ]
@@ -67,17 +95,31 @@
       "images": [
         {
           "file": "assets/img/t-02-a.jpg",
-          "sha256": "4f1214cb1d3b706f9e93e1e269027623c49d07b32551a542e753a698933c59fb",
-          "bytes": 26119,
+          "sha256": "d158cb84f62d140ec6edc96c0b885a0642776418b000ff3391585725cd8b642d",
+          "bytes": 25673,
           "captured": "2026-10-30",
-          "slot": "portrait"
+          "slot": "face"
         },
         {
           "file": "assets/img/t-02-b.jpg",
-          "sha256": "8a0ec6c0483b2d31525e77583dea525f2ec26f441d26d0f5989df6392d42f293",
-          "bytes": 31313,
+          "sha256": "c741f053ef7a966233a9bfa4b630ad7cf2232f2e7b010c1acc5a6e7b194e3e7a",
+          "bytes": 30995,
           "captured": "2026-10-30",
-          "slot": "editorial"
+          "slot": "half"
+        },
+        {
+          "file": "assets/img/t-02-c.jpg",
+          "sha256": "9c7450a61ff1f6def5daa4f67b4d43ef405bad080fc725df43c94e37471ac85a",
+          "bytes": 28538,
+          "captured": "2026-10-30",
+          "slot": "full"
+        },
+        {
+          "file": "assets/img/t-02-d.jpg",
+          "sha256": "5394c70615ff9e0bffcff7392fcc8b11cd397507b9d19fe7e6cc124f2a9c1c04",
+          "bytes": 26743,
+          "captured": "2026-10-30",
+          "slot": "profile"
         }
       ],
       "measurements": {
@@ -96,14 +138,28 @@
           "version": 1,
           "slot": "portrait",
           "date": "2026-08-22",
-          "sha256": "75a0999042f52a20b2b77a182cc7d8938d8e23c73c1d0a3d63ffab79fe570e65",
+          "sha256": "3ee9d3b67856dc5894825c3d0aa933b9b68fb6a3e1f05341e663b5f8c9c6100a",
           "note": "Superseded by version 2"
         },
         {
           "version": 1,
           "slot": "editorial",
           "date": "2026-08-22",
-          "sha256": "83edb5d99fbf3d5fb7b0f51b41232e26f966810e0204cf49c9459a022eb408c7",
+          "sha256": "ee4d4d33cb40e0905b2d463bd063566205d76078a4b8221a76b97d0c049e1cea",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-08-22",
+          "sha256": "eeaece9ab670888b2c15d765bca3b6bb40b4dcee9f0e80f54eb11f32330620a5",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-08-22",
+          "sha256": "a090f8a6a97e055dbdcaf26783d1fa74b1b81ea37431e710cfd166e0c93af804",
           "note": "Superseded by version 2"
         }
       ]
@@ -119,17 +175,24 @@
       "images": [
         {
           "file": "assets/img/t-03-a.jpg",
-          "sha256": "e89b6defa3623ad562ad2e5934853a2845721d008bbe6ad4868783e6a890b353",
-          "bytes": 27293,
+          "sha256": "89a2cd7645ecb439bc390ad4b5335d76355896e71379ef5becc43582350b4ffe",
+          "bytes": 26766,
           "captured": "2026-12-02",
-          "slot": "portrait"
+          "slot": "face"
         },
         {
           "file": "assets/img/t-03-b.jpg",
-          "sha256": "28a3f8e2bf683b97915f741749b2fe8c75ed07b9330d79e08057021835c844fd",
-          "bytes": 29251,
+          "sha256": "187814e4d407dcd6d636ea7a75c35c8bad5362f6804984d35d20906368090529",
+          "bytes": 28465,
           "captured": "2026-12-02",
-          "slot": "editorial"
+          "slot": "half"
+        },
+        {
+          "file": "assets/img/t-03-c.jpg",
+          "sha256": "ff706c114c0eb71e146a5ca0afba6995f8bd098bb6c8a3010e56000b5f16c1b8",
+          "bytes": 25755,
+          "captured": "2026-12-02",
+          "slot": "full"
         }
       ],
       "measurements": {
@@ -148,14 +211,21 @@
           "version": 1,
           "slot": "portrait",
           "date": "2026-10-11",
-          "sha256": "bec437d9ed0d7d9cd53567c7f0b2f877445e618fec485d2144c0927e1fd90f63",
+          "sha256": "992d46e3f19d9589cd2adae82260d5d043881f174e99606e333421e406cc7b89",
           "note": "Superseded by version 2"
         },
         {
           "version": 1,
           "slot": "editorial",
           "date": "2026-10-11",
-          "sha256": "8326e9d446f185c92689bfb7d63284dcbcf0aabbfc0e7e26fde4be6d2d39c02b",
+          "sha256": "db6ed9bfb16f71d5fcaeef10f03bde4ed863ecd5b3397c7023febfa551e14a91",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-10-11",
+          "sha256": "bb4a4bdbd1f70bc941ca866b4dcd1cae551adbe386f25aeaf86d83bc55184903",
           "note": "Superseded by version 2"
         }
       ]
@@ -171,17 +241,31 @@
       "images": [
         {
           "file": "assets/img/t-04-a.jpg",
-          "sha256": "534b396fd1a2bb0f16e8988620c6e51ab556b0686d278fe4d39213f2d7092f1f",
-          "bytes": 31305,
+          "sha256": "1fa72c6c522ca2460286ab7236c5e0e7f94718bb0fe190a8d823f45f3ca9bb4d",
+          "bytes": 31071,
           "captured": "2026-11-05",
-          "slot": "portrait"
+          "slot": "face"
         },
         {
           "file": "assets/img/t-04-b.jpg",
-          "sha256": "e5bb315d70f28c653134f52df09185e81061015f8516009bd0a797a6b242bf22",
-          "bytes": 26072,
+          "sha256": "85f8b79b354a35f024a011ea0fd4642d66839db2ee432ebea94d68f221dce5ec",
+          "bytes": 25720,
           "captured": "2026-11-05",
-          "slot": "editorial"
+          "slot": "half"
+        },
+        {
+          "file": "assets/img/t-04-c.jpg",
+          "sha256": "67412ce6abca98c5bcc878a783a04bc4755676d52a8d65fb56bc1175a56ef167",
+          "bytes": 26849,
+          "captured": "2026-11-05",
+          "slot": "full"
+        },
+        {
+          "file": "assets/img/t-04-d.jpg",
+          "sha256": "f8f21ed9ac0ec240b0ca2adaedbf5ccaa6cbeaec3f397a9ce0dcb90b1bb6327f",
+          "bytes": 28499,
+          "captured": "2026-11-05",
+          "slot": "profile"
         }
       ],
       "measurements": {
@@ -200,14 +284,28 @@
           "version": 1,
           "slot": "portrait",
           "date": "2026-09-19",
-          "sha256": "f5299360885084cd79fda1e01a8c38033b245c2af87e601c132a04aafd2c7e8a",
+          "sha256": "f3da92ba082cb5b006e35f665f94e3665128329f8d0df3b1751734a3418446f1",
           "note": "Superseded by version 2"
         },
         {
           "version": 1,
           "slot": "editorial",
           "date": "2026-09-19",
-          "sha256": "a39fda880cc83eb13ce45971b687a89aa37ae470497e478737633711f93893b2",
+          "sha256": "9ff7ce209b7c943e7f5a7f380a3a71cf84c282d5ac7508b09e27e054707f7761",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-09-19",
+          "sha256": "db6775750bc4bf4f80413db787ffe199d6a9b42f2b1876be3bcdf6a9f5360d37",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-09-19",
+          "sha256": "6a2f3f32c17377eb90bcbf0bb0956665cd94515ad4aeab5abbcb33a8fab914ce",
           "note": "Superseded by version 2"
         }
       ]
@@ -223,17 +321,31 @@
       "images": [
         {
           "file": "assets/img/t-05-a.jpg",
-          "sha256": "548d60f937ea5bc6694497c17ca5f62ee2a74aae0f6dc5ff01b7018fc0de6db5",
-          "bytes": 29250,
+          "sha256": "81fc13219a0c8a20393e57fe8ae50c27b6428609520b714f531ec80c2902462a",
+          "bytes": 28564,
           "captured": "2026-11-27",
-          "slot": "portrait"
+          "slot": "face"
         },
         {
           "file": "assets/img/t-05-b.jpg",
-          "sha256": "7de289dd1fdb3a21f24b4f333269e7bb7cca340044cf0b8df16ca1f7e5d59a66",
-          "bytes": 26110,
+          "sha256": "956fb72b4e6940574db7253970e4b826cfb8fe20ffdefe3aa694ec11dfdaa52a",
+          "bytes": 26693,
           "captured": "2026-11-27",
-          "slot": "editorial"
+          "slot": "half"
+        },
+        {
+          "file": "assets/img/t-05-c.jpg",
+          "sha256": "dbc8a254830c9e15482eadeecbd1906d455f0770884effd95efafd191e8bdcc3",
+          "bytes": 31045,
+          "captured": "2026-11-27",
+          "slot": "full"
+        },
+        {
+          "file": "assets/img/t-05-d.jpg",
+          "sha256": "bbcf38bd59a25ed743e541d525fef9e6b5fbaab7ece813dfc56f49b27403dd21",
+          "bytes": 25723,
+          "captured": "2026-11-27",
+          "slot": "profile"
         }
       ],
       "measurements": {
@@ -252,14 +364,28 @@
           "version": 1,
           "slot": "portrait",
           "date": "2026-10-02",
-          "sha256": "84ae1d01691202c0fd364836c2ef61ddb831b187c8e47101223ad4277ea8e5a8",
+          "sha256": "0adca3645e0666f28e0f2f98db1d78e11d1bd1ffd98016bd0d491542442f69da",
           "note": "Superseded by version 2"
         },
         {
           "version": 1,
           "slot": "editorial",
           "date": "2026-10-02",
-          "sha256": "9c0ff74307c50a0543d26093189cb264193265476e8a7ff970aaf83406dda77e",
+          "sha256": "3ca439a553379dcba5ab68ba68d2c870889dbdf67e7084a8d946eb8aa0e905d8",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-10-02",
+          "sha256": "c988021d17dc51114d115f9c02844bf2d7bdd34f9b9f774cd85d69f98a2d7373",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-10-02",
+          "sha256": "4c7cd6a0719ca5d96604d231a7fa4c595a460b947a7bc9c9f5e956384ba61198",
           "note": "Superseded by version 2"
         }
       ]
@@ -275,17 +401,31 @@
       "images": [
         {
           "file": "assets/img/t-06-a.jpg",
-          "sha256": "c8ab1f649fe2c0aa95e5767c3cbad42553d570bb7f20c3d571e6bc1e037742db",
-          "bytes": 27374,
+          "sha256": "a371a1090553bc16f5f84f1d0186f74b3a3db70b7ca64d8394f1ccb219bba53a",
+          "bytes": 26792,
           "captured": "2026-10-14",
-          "slot": "portrait"
+          "slot": "face"
         },
         {
           "file": "assets/img/t-06-b.jpg",
-          "sha256": "12841cbf69cc40117894c467b67b7ee807864cbbbbd1c1c3489b6d2eef8c0211",
-          "bytes": 31404,
+          "sha256": "ccfb7fa0429d3da3712d13d24b15386fda90ae0142a69c2d04dfa1091af71912",
+          "bytes": 31077,
           "captured": "2026-10-14",
-          "slot": "editorial"
+          "slot": "half"
+        },
+        {
+          "file": "assets/img/t-06-c.jpg",
+          "sha256": "3daa7d404bfa0f29c25fc2d24872c947bc3298e7acdbe02bb0f6879bc2fc1e14",
+          "bytes": 28475,
+          "captured": "2026-10-14",
+          "slot": "full"
+        },
+        {
+          "file": "assets/img/t-06-d.jpg",
+          "sha256": "1bc0c655d5308f0849f531a52b8f9bb8694330e21178d2969fce14cdc7c889b7",
+          "bytes": 25696,
+          "captured": "2026-10-14",
+          "slot": "profile"
         }
       ],
       "measurements": {
@@ -304,14 +444,28 @@
           "version": 1,
           "slot": "portrait",
           "date": "2026-07-30",
-          "sha256": "a55f73aaa517cbe729778f19ca5a7dc33090a0fa88801a4dfe3bd19c00dca55a",
+          "sha256": "bd59800188116f63da09dc786f2f1fb448fdbeb9aa8a15d99dc067e9c29f563d",
           "note": "Superseded by version 2"
         },
         {
           "version": 1,
           "slot": "editorial",
           "date": "2026-07-30",
-          "sha256": "6374e2c254e15c4ba7e2df02b2f25525ca4de2ad0af8c8dd7ee08d45163bd888",
+          "sha256": "76431bf44186cbc4c017185ce16c703b4291fd3d60490a2cc77a08d4fa1ff3c7",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-07-30",
+          "sha256": "55a856e586d8df4e6e424789afa96ced619500d6fba6047a704851c913c928bf",
+          "note": "Superseded by version 2"
+        },
+        {
+          "version": 1,
+          "slot": "editorial",
+          "date": "2026-07-30",
+          "sha256": "632add209c296023c58f054bbff3e3fc3860214dc7a2cea85cd558bd5823fc35",
           "note": "Superseded by version 2"
         }
       ]
