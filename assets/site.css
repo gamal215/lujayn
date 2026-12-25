@@ -622,3 +622,13 @@ html[data-theme="c"]{--accent:#B9BEC3;--accent-2:#D2D6DA;--ivory:#0B0B0C;--paper
 .slot__meta code{font-family:ui-monospace,monospace;direction:ltr;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .slot__meta i{font-style:normal}
 @media (max-width:760px){.slots{grid-template-columns:repeat(2,1fr)}}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,50px);align-items:start}
+.calc__form{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(14px,2.4vw,28px)}
+.calc__form .field{margin-bottom:18px}
+.calc__panel{border:1px solid var(--line);background:var(--paper);padding:clamp(16px,2.6vw,26px)}
+.calc__big{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;line-height:1.1;margin-bottom:14px;font-variant-numeric:tabular-nums}
+.calc__big b{font-weight:700}
+@media (max-width:1024px){.calc{grid-template-columns:1fr}}
+@media (max-width:480px){.calc__form{grid-template-columns:1fr}}
