@@ -607,3 +607,18 @@ html[data-theme="c"]{--accent:#B9BEC3;--accent-2:#D2D6DA;--ivory:#0B0B0C;--paper
 .brand{align-items:center;text-align:center}
 .brand__lat{letter-spacing:.42em;padding-inline-start:.42em;display:block}
 .ftr .brand{align-items:center}
+
+/* intake: four photo slots */
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.slot{display:grid;gap:6px;cursor:pointer}
+.slot input{position:absolute;opacity:0;width:1px;height:1px}
+.slot__frame{position:relative;display:grid;place-items:center;aspect-ratio:3/4;border:1px dashed var(--line);background:transparent;overflow:hidden}
+.slot__frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+.slot__frame b{font-size:11.5px;font-weight:500;color:var(--ink-3);text-align:center;padding:4px}
+.slot.is-set .slot__frame{border-style:solid}
+.slot.is-set .slot__frame img{display:block}
+.slot.is-set .slot__frame b{position:absolute;inset-inline-start:0;bottom:0;background:rgba(11,11,12,.72);color:#F4EFE6;font-size:10px;padding:3px 6px;width:100%}
+.slot__meta{display:grid;gap:2px;font-size:9.5px;color:var(--ink-3)}
+.slot__meta code{font-family:ui-monospace,monospace;direction:ltr;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slot__meta i{font-style:normal}
+@media (max-width:760px){.slots{grid-template-columns:repeat(2,1fr)}}

@@ -65,16 +65,26 @@
     <span></span></div><ul class="list list--x rv"><li>كاستنج يفتح ويُغلق وأنت خارج القائمة.</li><li>صورة تُرسل بلا سجل، فتُعدَّل ولا يعرف أحد.</li><li>قياسات تُقال شفهيًا ثم تُنسى، فتخسر عملًا لصالح رقم أدق.</li><li>ملف يُبنى بعد سنة، وأنت كنت تستطيع بناءه اليوم.</li></ul>
 <div class="note rv">هذه ليست أرقامًا. هي ما يحدث فعلًا لمن يتأخر. ولا نضيف رقمًا لا نستطيع حسابه.</div></div></section>
 <section class="sec" id=""><div class="wrap"><div class="sec__head"><span class="kicker">٠٢</span><h2 class="h2">ابدأ بصورة واحدة</h2>
-    <span></span></div><p class="lede" style="margin-bottom:clamp(20px,3vw,34px)">لا استمارة الآن. صورة واحدة فقط، تُحسب بصمتها على جهازك، وتبقى عندك. بعدها تُكمل بياناتك.</p><div class="stepbox rv" data-first-photo>
-    <div class="stepbox__head"><h3>الخطوة ١ — صورة واحدة</h3><span class="stepbox__n" data-step-label>1 / 4</span></div>
-    <label class="drop" style="min-height:150px">
-      <strong>أفلت صورة هنا، أو اخترها من جهازك</strong><span class="small">تُحسب بصمة الصورة على جهازك. لا تُرفع إلى أي سيرفر، ولا تُرسل مع الرسالة إلا إذا أرفقتها أنت.</span>
-      <input type="file" accept="image/*" style="max-width:100%">
-    </label>
-    <div data-fp-out style="margin-top:14px"></div>
-    <input type="hidden" data-photo-hash>
+    <span></span></div><p class="lede" style="margin-bottom:clamp(20px,3vw,34px)">لا استمارة الآن. صورة واحدة فقط، تُحسب بصمتها على جهازك، وتبقى عندك. بعدها تُكمل بياناتك.</p><div class="stepbox rv" data-pdf-intake>
+    <div class="stepbox__head"><h3>الخطوة ١ — أربع صور</h3><span class="stepbox__n">1 / 4</span></div>
+    <p class="small" style="margin-bottom:14px">ارفع أربع صور: وش، نص جسم، جسم كامل، بروفايل. الصورة بتتصغّر على جهازك (أقصى عرض ١٢٠٠ بكسل، جودة ٨٥) وبصمتها SHA-256 بتتحسب هنا. مفيش أي رفع لأي سيرفر.</p>
+    <div class="slots"><label class="slot" data-slot="0">
+      <input type="file" accept="image/*" aria-label="وش">
+      <span class="slot__frame"><img data-thumb alt=""><b>وش</b></span>
+      <span class="slot__meta"><code data-hash></code><i data-size></i></span></label><label class="slot" data-slot="1">
+      <input type="file" accept="image/*" aria-label="نص جسم">
+      <span class="slot__frame"><img data-thumb alt=""><b>نص جسم</b></span>
+      <span class="slot__meta"><code data-hash></code><i data-size></i></span></label><label class="slot" data-slot="2">
+      <input type="file" accept="image/*" aria-label="جسم كامل">
+      <span class="slot__frame"><img data-thumb alt=""><b>جسم كامل</b></span>
+      <span class="slot__meta"><code data-hash></code><i data-size></i></span></label><label class="slot" data-slot="3">
+      <input type="file" accept="image/*" aria-label="بروفايل">
+      <span class="slot__frame"><img data-thumb alt=""><b>بروفايل</b></span>
+      <span class="slot__meta"><code data-hash></code><i data-size></i></span></label></div>
+    <div class="btns" style="margin-top:18px"><button class="btn" type="button" data-make-pdf>إنشاء ملف PDF</button></div>
+    <div data-pdf-out style="margin-top:14px"></div>
   </div>
-<div class="rv" data-step2 hidden><div class="stepbox__head"><h3>بياناتك</h3><span class="stepbox__n">2 / 4</span></div><form class="form" data-intake data-to="sanad.tools.eg@gmail.com" data-subject="LUJAYN — تقديم موهبة">
+<div class="rv"><form class="form" data-intake data-to="sanad.tools.eg@gmail.com" data-subject="LUJAYN — تقديم موهبة">
     <div class="field"><label for="name">الاسم الكامل *</label><input id="name" name="name" type="text" data-label="الاسم الكامل" required  ></div><div class="field"><label for="birth">سنة الميلاد *</label><input id="birth" name="birth" type="number" data-label="سنة الميلاد" required placeholder="2001" inputmode="numeric"></div><div class="field"><label for="city">المدينة *</label><input id="city" name="city" type="text" data-label="المدينة" required  ></div><div class="field"><label for="phone">رقم للتواصل *</label><input id="phone" name="phone" type="tel" data-label="رقم للتواصل" required  inputmode="tel"></div><div class="field"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" data-label="البريد الإلكتروني"  ></div><div class="field"><label for="type">القسم *</label><select id="type" name="type" data-label="القسم" required><option value="">اختر…</option><option>موديل</option><option>ممثل</option><option>وجه إعلانات</option><option>مؤدي</option></select></div><div class="field"><label for="height">الطول (سم)</label><input id="height" name="height" type="number" data-label="الطول (سم)"  inputmode="numeric"></div><div class="field"><label for="chest">الصدر (سم)</label><input id="chest" name="chest" type="number" data-label="الصدر (سم)"  inputmode="numeric"></div><div class="field"><label for="waist">الوسط (سم)</label><input id="waist" name="waist" type="number" data-label="الوسط (سم)"  inputmode="numeric"></div><div class="field"><label for="hips">الأرداف (سم)</label><input id="hips" name="hips" type="number" data-label="الأرداف (سم)"  inputmode="numeric"></div><div class="field"><label for="shoe">مقاس الحذاء</label><input id="shoe" name="shoe" type="number" data-label="مقاس الحذاء"  inputmode="numeric"></div><div class="field"><label for="exp">الخبرة</label><select id="exp" name="exp" data-label="الخبرة"><option value="">اختر…</option><option>لا خبرة</option><option>أقل من سنة</option><option>1–3 سنوات</option><option>أكثر من 3 سنوات</option></select></div><div class="field"><label for="travel">الإتاحة للسفر</label><select id="travel" name="travel" data-label="الإتاحة للسفر"><option value="">اختر…</option><option>نعم</option><option>لا</option><option>حسب الموعد</option></select></div><div class="field field--full"><label for="links">رابط ملف أو ريل</label><input id="links" name="links" type="text" data-label="رابط ملف أو ريل" placeholder="https://" ><span class="hint">رابط واحد يكفي. لا تُرسل كلمات مرور.</span></div><div class="field field--full"><label for="note">ملاحظات</label><textarea id="note" name="note" data-label="ملاحظات" placeholder=""></textarea></div>
     <label class="check field--full"><input type="checkbox" data-consent> <span>أوافق على مراجعة بياناتي من المنصة، وأعلم أن القبول ليس تلقائيًا، وأن ملفي لا يُنشر قبل توقيع العقد. البيانات التي أرسلها صحيحة، والصور المرفقة لي وبإذن مصورها.</span></label>
     <div class="field field--full" style="margin-bottom:8px"><button class="btn" type="submit">بناء الرسالة</button></div>
@@ -124,4 +134,4 @@
 </footer>
 <script src="assets/site.js" defer></script>
 </body>
-</html>
+</html><script src="assets/intake.js" defer></script>

@@ -65,16 +65,26 @@
     <span></span></div><ul class="list list--x rv"><li>A casting opens and closes while you are outside the list.</li><li>A photo sent with no record can be retouched, and no one knows.</li><li>Measurements said out loud are forgotten, and you lose a job to a more exact number.</li><li>A file built a year from now, when it could be built today.</li></ul>
 <div class="note rv">These are not statistics. They are what actually happens to someone who waits. We do not add a number we cannot compute.</div></div></section>
 <section class="sec" id=""><div class="wrap"><div class="sec__head"><span class="kicker">02</span><h2 class="h2">Start with one photo</h2>
-    <span></span></div><p class="lede" style="margin-bottom:clamp(20px,3vw,34px)">No form yet. One photo, hashed on your own device, and kept with you. After that you complete your details.</p><div class="stepbox rv" data-first-photo>
-    <div class="stepbox__head"><h3>Step 1 — one photo</h3><span class="stepbox__n" data-step-label>1 / 4</span></div>
-    <label class="drop" style="min-height:150px">
-      <strong>Drop a photo here, or choose one from your device</strong><span class="small">The fingerprint is computed on your device. Nothing is uploaded, and nothing is sent with your message unless you attach it yourself.</span>
-      <input type="file" accept="image/*" style="max-width:100%">
-    </label>
-    <div data-fp-out style="margin-top:14px"></div>
-    <input type="hidden" data-photo-hash>
+    <span></span></div><p class="lede" style="margin-bottom:clamp(20px,3vw,34px)">No form yet. One photo, hashed on your own device, and kept with you. After that you complete your details.</p><div class="stepbox rv" data-pdf-intake>
+    <div class="stepbox__head"><h3>Step 1 — four photos</h3><span class="stepbox__n">1 / 4</span></div>
+    <p class="small" style="margin-bottom:14px">Add four photos: face, half body, full body, profile. Each is resized on your device (max 1200px, quality 85) and its SHA-256 is computed here. Nothing is uploaded.</p>
+    <div class="slots"><label class="slot" data-slot="0">
+      <input type="file" accept="image/*" aria-label="Face">
+      <span class="slot__frame"><img data-thumb alt=""><b>Face</b></span>
+      <span class="slot__meta"><code data-hash></code><i data-size></i></span></label><label class="slot" data-slot="1">
+      <input type="file" accept="image/*" aria-label="Half body">
+      <span class="slot__frame"><img data-thumb alt=""><b>Half body</b></span>
+      <span class="slot__meta"><code data-hash></code><i data-size></i></span></label><label class="slot" data-slot="2">
+      <input type="file" accept="image/*" aria-label="Full body">
+      <span class="slot__frame"><img data-thumb alt=""><b>Full body</b></span>
+      <span class="slot__meta"><code data-hash></code><i data-size></i></span></label><label class="slot" data-slot="3">
+      <input type="file" accept="image/*" aria-label="Profile">
+      <span class="slot__frame"><img data-thumb alt=""><b>Profile</b></span>
+      <span class="slot__meta"><code data-hash></code><i data-size></i></span></label></div>
+    <div class="btns" style="margin-top:18px"><button class="btn" type="button" data-make-pdf>Build the PDF</button></div>
+    <div data-pdf-out style="margin-top:14px"></div>
   </div>
-<div class="rv" data-step2 hidden><div class="stepbox__head"><h3>Your details</h3><span class="stepbox__n">2 / 4</span></div><form class="form" data-intake data-to="sanad.tools.eg@gmail.com" data-subject="LUJAYN — talent application">
+<div class="rv"><form class="form" data-intake data-to="sanad.tools.eg@gmail.com" data-subject="LUJAYN — talent application">
     <div class="field"><label for="name">Full name *</label><input id="name" name="name" type="text" data-label="Full name" required  ></div><div class="field"><label for="birth">Year of birth *</label><input id="birth" name="birth" type="number" data-label="Year of birth" required placeholder="2001" inputmode="numeric"></div><div class="field"><label for="city">City *</label><input id="city" name="city" type="text" data-label="City" required  ></div><div class="field"><label for="phone">Contact number *</label><input id="phone" name="phone" type="tel" data-label="Contact number" required  inputmode="tel"></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" data-label="Email"  ></div><div class="field"><label for="type">Division *</label><select id="type" name="type" data-label="Division" required><option value="">Choose…</option><option>Model</option><option>Actor</option><option>Commercial face</option><option>Performer</option></select></div><div class="field"><label for="height">Height (cm)</label><input id="height" name="height" type="number" data-label="Height (cm)"  inputmode="numeric"></div><div class="field"><label for="chest">Chest (cm)</label><input id="chest" name="chest" type="number" data-label="Chest (cm)"  inputmode="numeric"></div><div class="field"><label for="waist">Waist (cm)</label><input id="waist" name="waist" type="number" data-label="Waist (cm)"  inputmode="numeric"></div><div class="field"><label for="hips">Hips (cm)</label><input id="hips" name="hips" type="number" data-label="Hips (cm)"  inputmode="numeric"></div><div class="field"><label for="shoe">Shoe size</label><input id="shoe" name="shoe" type="number" data-label="Shoe size"  inputmode="numeric"></div><div class="field"><label for="exp">Experience</label><select id="exp" name="exp" data-label="Experience"><option value="">Choose…</option><option>None</option><option>Under a year</option><option>1–3 years</option><option>Over 3 years</option></select></div><div class="field"><label for="travel">Travel</label><select id="travel" name="travel" data-label="Travel"><option value="">Choose…</option><option>Yes</option><option>No</option><option>Depending on the date</option></select></div><div class="field field--full"><label for="links">Link to a portfolio or reel</label><input id="links" name="links" type="text" data-label="Link to a portfolio or reel" placeholder="https://" ><span class="hint">One link is enough. Never send a password.</span></div><div class="field field--full"><label for="note">Notes</label><textarea id="note" name="note" data-label="Notes" placeholder=""></textarea></div>
     <label class="check field--full"><input type="checkbox" data-consent> <span>I agree that the platform may review my details, and I understand that acceptance is not automatic and that my file is not published before a contract. The details I send are true, and the photos are mine or taken with the photographer's permission.</span></label>
     <div class="field field--full" style="margin-bottom:8px"><button class="btn" type="submit">Build the message</button></div>
@@ -124,4 +134,4 @@
 </footer>
 <script src="../assets/site.js" defer></script>
 </body>
-</html>
+</html><script src="../assets/intake.js" defer></script>
