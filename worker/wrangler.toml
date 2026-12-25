@@ -1,0 +1,23 @@
+name = "talaa-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Free plan only. No paid features, no cron triggers that need a paid plan.
+# (D1 scheduled backups run from GitHub Actions, see .github/workflows/d1-backup.yml)
+
+[[d1_databases]]
+binding = "DB"
+database_name = "talaa"
+database_id = "local-placeholder"
+migrations_dir = "migrations"
+
+# Images never go in D1. R2 holds the bytes; D1 keeps the key and the hash.
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "talaa-media"
+
+[vars]
+ENVIRONMENT = "production"
+SESSION_DAYS = "7"
+TURNSTILE_SITE_KEY = ""
