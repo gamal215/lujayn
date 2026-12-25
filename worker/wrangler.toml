@@ -1,4 +1,4 @@
-name = "talaa-api"
+name = "lujayn-api"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
 workers_dev = true
@@ -8,14 +8,14 @@ workers_dev = true
 
 [[d1_databases]]
 binding = "DB"
-database_name = "talaa"
+database_name = "lujayn"
 database_id = "local-placeholder"
 migrations_dir = "migrations"
 
 # Images never go in D1. R2 holds the bytes; D1 keeps the key and the hash.
 [[r2_buckets]]
 binding = "MEDIA"
-bucket_name = "talaa-media"
+bucket_name = "lujayn-media"
 
 [vars]
 ENVIRONMENT = "production"

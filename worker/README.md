@@ -30,8 +30,8 @@ account id.
 
 ```bash
 cd worker
-npx wrangler d1 create talaa            # copy the database_id into wrangler.toml
-npx wrangler d1 execute talaa --remote --file=schema.sql
+npx wrangler d1 create lujayn            # copy the database_id into wrangler.toml
+npx wrangler d1 execute lujayn --remote --file=schema.sql
 npx wrangler secret put TURNSTILE_SECRET
 npx wrangler deploy
 ```
@@ -41,7 +41,7 @@ Then in the Pages project (or a route) point `/api/*` at the Worker.
 ## Verify locally without an account
 
 ```bash
-npx wrangler d1 execute talaa --local --file=schema.sql
+npx wrangler d1 execute lujayn --local --file=schema.sql
 npx wrangler dev --local --port 8787
 curl -s localhost:8787/api/health
 ```
