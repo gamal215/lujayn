@@ -602,3 +602,8 @@ html[data-theme="c"]{--accent:#B9BEC3;--accent-2:#D2D6DA;--ivory:#0B0B0C;--paper
 .avail__key{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-3);flex-wrap:wrap}
 .avail__key .av{width:12px;aspect-ratio:auto;height:12px;display:inline-block}
 @media (max-width:760px){.digis{grid-template-columns:repeat(2,1fr)}.avail{grid-template-columns:repeat(6,1fr)}}
+
+/* wordmark: Latin centred on the Arabic baseline axis */
+.brand{align-items:center;text-align:center}
+.brand__lat{letter-spacing:.42em;padding-inline-start:.42em;display:block}
+.ftr .brand{align-items:center}
